@@ -1,0 +1,29 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: https://pchenblog.netlify.app
+display_url: https://pchenblog.netlify.app
+locale: zh_Hans
+publish_mode: editorial_workflow
+
+media_folder: "source/images"
+public_folder: "/images"
+
+collections:
+  - name: posts
+    label: 文章
+    folder: source/_posts
+    sort: date:desc
+    create: true
+    editor:
+      preview: true
+    fields:
+      - { label: 标题, name: title, widget: string }
+      - { label: 发布日期, name: date, widget: datetime, format: "YYYY-MM-DD HH:mm:ss", date_format: "YYYY-MM-DD", time_format: "HH:mm:ss", required: false }
+      - { label: 更新日期, name: updateDate, widget: datetime, format: "YYYY-MM-DD HH:mm:ss", date_format: "YYYY-MM-DD", time_format: "HH:mm:ss", required: false }
+      - { label: 标签, name: tags, widget: list, required: false }
+      - { label: 分类, name: categories, widget: list, required: false }
+      - { label: 正文, name: body, widget: markdown, required: false }
+      - { label: 评论, name: comments, widget: boolean, default: true, required: false }
+      - { label: 置顶权重, name: top, widget: number, value_type: int, default: 0, required: false }
