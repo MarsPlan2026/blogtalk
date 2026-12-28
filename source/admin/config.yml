@@ -24,6 +24,7 @@ collections:
       - { label: 更新日期, name: updateDate, widget: datetime, format: "YYYY-MM-DD HH:mm:ss", date_format: "YYYY-MM-DD", time_format: "HH:mm:ss", required: false }
       - { label: 标签, name: tags, widget: list, required: false }
       - { label: 分类, name: categories, widget: list, required: false }
+      - { label: 启用 LaTeX 公式, name: mathjax, widget: boolean, default: true, required: false }
       - { label: 正文, name: body, widget: markdown, required: false }
       - { label: 评论, name: comments, widget: boolean, default: true, required: false }
       - { label: 置顶权重, name: top, widget: number, value_type: int, default: 0, required: false }

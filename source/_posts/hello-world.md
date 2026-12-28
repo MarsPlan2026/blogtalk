@@ -1,6 +1,7 @@
 ---
 title: 欢迎来到我的博客
 date: 2026-12-28 19:12:42
+mathjax: true
 categories:
   - 博客
 tags:
@@ -33,3 +34,11 @@ npx hexo new "文章标题"
 npm run clean
 npm run build
 ```
+
+## LaTeX 公式示例
+
+行内公式：$\epsilon\_0 > 0$。
+
+块级公式：
+
+$$E = mc^2$$

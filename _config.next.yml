@@ -44,6 +44,14 @@ reading_progress:
   color: "#37c6c0"
   height: 3px
 
+math:
+  every_page: false
+  mathjax:
+    enable: true
+    tags: ams
+  katex:
+    enable: false
+
 local_search:
   enable: true
   trigger: auto
