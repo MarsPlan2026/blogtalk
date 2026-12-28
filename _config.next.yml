@@ -2,6 +2,7 @@
 scheme: Pisces
 
 custom_file_path:
+  bodyEnd: source/_data/body-end.njk
   style: source/_data/styles.styl
 
 menu:
