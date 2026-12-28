@@ -12,4 +12,6 @@ Markdown 标题和段落现在会正常渲染。
 
 行内公式：$E=mc^2$。
 
-块级公式：$$\frac{a}{b} = \int_0^1 x\mathrm{d}x$$
+块级公式：
+
+$$\frac{a}{b} = \int_0^1 x\mathrm{d}x$$
