@@ -25,6 +25,11 @@ collections:
       - { label: 标签, name: tags, widget: list, required: false }
       - { label: 分类, name: categories, widget: list, required: false }
       - { label: 启用 LaTeX 公式, name: mathjax, widget: boolean, default: true, required: false }
-      - { label: 正文, name: body, widget: markdown, required: false }
+      - label: 正文
+        name: body
+        widget: markdown
+        modes: [raw, rich_text]
+        hint: "默认是 Markdown 源码模式，可直接粘贴或输入 Markdown（例如 # 标题、$$公式$$）；工具栏可切换可视化模式。"
+        required: false
       - { label: 评论, name: comments, widget: boolean, default: true, required: false }
       - { label: 置顶权重, name: top, widget: number, value_type: int, default: 0, required: false }
