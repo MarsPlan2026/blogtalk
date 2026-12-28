@@ -1,6 +1,9 @@
 # NexT theme overrides
 scheme: Pisces
 
+custom_file_path:
+  style: source/_data/styles.styl
+
 menu:
   home: / || fa fa-home
   about: /about/ || fa fa-user
