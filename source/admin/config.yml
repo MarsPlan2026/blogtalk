@@ -28,8 +28,8 @@ collections:
       - label: 正文
         name: body
         widget: markdown
-        modes: [raw, rich_text]
-        hint: "默认是 Markdown 源码模式，可直接粘贴或输入 Markdown（例如 # 标题、$$公式$$）；工具栏可切换可视化模式。"
+        modes: [raw]
+        hint: "正文以 Markdown 源码保存。直接粘贴或输入 # 标题、$$公式$$ 等，不要在前面加反斜杠。"
         required: false
       - { label: 评论, name: comments, widget: boolean, default: true, required: false }
       - { label: 置顶权重, name: top, widget: number, value_type: int, default: 0, required: false }
